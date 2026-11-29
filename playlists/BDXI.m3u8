@@ -1,8 +1,8 @@
 #EXTM3U
 # KB IPTV - BDXI
 # BEST FAST PLAYLIST
-# Total Channels: 837
-# Updated: 2026-11-28T23:13:33.906Z
+# Total Channels: 839
+# Updated: 2026-11-29T03:52:34.954Z
 # Facebook: https://www.facebook.com,kallyan.biswas.29
 
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla KB" tvg-logo="https://i.imgur.com/K1HmMRz.png" tvg-country="BD" group-title="Bangla" tvg-quality="720p",ATN Bangla KB
@@ -1121,6 +1121,9 @@ https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playl
 #EXTINF:-1 tvg-id="ChintpurniLive.in" tvg-name="Chintpurni Live KB" tvg-logo="https://papaji.freetvindia.com/media/Chintpurni_Live.png" tvg-country="IN" group-title="IPTV" tvg-quality="720p",Chintpurni Live KB
 https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8
 
+#EXTINF:-1 tvg-id="CitiChannelOnline.in" tvg-name="Citi Channel Online KB" tvg-logo="https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com" tvg-country="IN" group-title="Entertainment" tvg-quality="720p",Citi Channel Online KB
+http://cloud.logichost.in:1935/live/citi/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CnewsBharat.in" tvg-name="Cnews Bharat KB" tvg-logo="https://raw.githubusercontent.com/satish-kumar07/iptv-channel-logos/refs/heads/main/Cnews%20Bharat.png" tvg-country="IN" group-title="News" tvg-quality="720p",Cnews Bharat KB
 https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
 
@@ -2080,6 +2083,9 @@ https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCTV.in" tvg-name="MBC TV KB" tvg-logo="https://i.imgur.com/Z4PlPUg.png" tvg-country="IN" group-title="IPTV" tvg-quality="576p",MBC TV KB
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
+
+#EXTINF:-1 tvg-id="MediaVisionLiveTV.in" tvg-name="Media Vision Live TV KB" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif" tvg-country="IN" group-title="News" tvg-quality="576p",Media Vision Live TV KB
+https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
 
 #EXTINF:-1 tvg-id="MeiAlaiTV.in" tvg-name="Mei Alai TV KB" tvg-logo="https://www.meialai.com/assets/meialai-DBaBUZTH.png" tvg-country="IN" group-title="IPTV" tvg-quality="576p",Mei Alai TV KB
 https://meialai.iptelevishion.com/meialai/2/index.m3u8
