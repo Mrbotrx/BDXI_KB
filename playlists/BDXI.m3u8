@@ -1,8 +1,8 @@
 #EXTM3U
 # KB IPTV - BDXI
 # BEST FAST PLAYLIST
-# Total Channels: 839
-# Updated: 2026-11-29T21:05:13.088Z
+# Total Channels: 841
+# Updated: 2026-11-30T02:49:28.762Z
 # Facebook: https://www.facebook.com,kallyan.biswas.29
 
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla KB" tvg-logo="https://i.imgur.com/K1HmMRz.png" tvg-country="BD" group-title="Bangla" tvg-quality="720p",ATN Bangla KB
@@ -505,6 +505,9 @@ https://ipcloud.live/nvision/nvisionhd/index.m3u8
 
 #EXTINF:-1 tvg-id="NammaBangalore.in" tvg-name="Namma Bangalore KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Namma_Bangalore.png" tvg-country="IN" group-title="Entertainment" tvg-quality="1080p",Namma Bangalore KB
 https://stream.ottlive.co.in/nammatv/index.m3u8
+
+#EXTINF:-1 tvg-id="Nattuvartha.in" tvg-name="Nattuvartha KB" tvg-logo="https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun" tvg-country="IN" group-title="Entertainment" tvg-quality="1080p",Nattuvartha KB
+https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="NDTVGoodTimes.in" tvg-name="NDTV Good Times KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png" tvg-country="IN" group-title="Lifestyle" tvg-quality="1080p",NDTV Good Times KB
 https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
@@ -1272,6 +1275,9 @@ https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
 
 #EXTINF:-1 tvg-id="LiveTimes.in" tvg-name="Live Times KB" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png" tvg-country="IN" group-title="News" tvg-quality="720p",Live Times KB
 https://stream.ottlive.co.in/livetimetv/index.m3u8
+
+#EXTINF:-1 tvg-id="MalabarChannelLive.in" tvg-name="Malabar Channel Live KB" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10" tvg-country="IN" group-title="Entertainment" tvg-quality="720p",Malabar Channel Live KB
+http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 
 #EXTINF:-1 tvg-id="MalabarPlus.in" tvg-name="Malabar Plus KB" tvg-logo="https://i.ibb.co/p6kf0FfH/1000151556.png" tvg-country="IN" group-title="Entertainment" tvg-quality="720p",Malabar Plus KB
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
