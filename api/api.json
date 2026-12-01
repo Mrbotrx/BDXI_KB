@@ -2,11 +2,11 @@
   "name": "KB IPTV",
   "brand": "KB",
   "description": "BEST FAST PLAYLIST",
-  "updated": "2026-11-30T12:48:07.532Z",
+  "updated": "2026-12-01T03:27:40.058Z",
   "total": {
     "bangladesh": 27,
     "india": 250,
-    "bdxi": 841
+    "bdxi": 808
   },
   "playlists": {
     "bangladesh": {
@@ -30,7 +30,7 @@
         "BD",
         "IN"
       ],
-      "total": 841,
+      "total": 808,
       "format": "M3U8",
       "url": "https://raw.githubusercontent.com/Mrbotrx/KB-IPTV/main/playlists/BDXI.m3u8"
     }
