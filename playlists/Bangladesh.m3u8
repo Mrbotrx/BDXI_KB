@@ -2,7 +2,7 @@
 # KB IPTV - Bangladesh
 # BEST FAST PLAYLIST
 # Total Channels: 27
-# Updated: 2026-12-02T17:11:21.328Z
+# Updated: 2026-12-03T18:58:43.894Z
 # Facebook: https://www.facebook.com,kallyan.biswas.29
 
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla KB" tvg-logo="https://i.imgur.com/K1HmMRz.png" tvg-country="BD" group-title="Bangla" tvg-quality="720p",ATN Bangla KB
@@ -45,7 +45,7 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-name="Rajdhani TV KB" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" tvg-country="BD" group-title="IPTV" tvg-quality="1080p",Rajdhani TV KB
-https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 
 #EXTINF:-1 tvg-id="AnandaTV.bd" tvg-name="Ananda TV KB" tvg-logo="https://i.imgur.com/jkbo7Qe.png" tvg-country="BD" group-title="Entertainment" tvg-quality="720p",Ananda TV KB
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
