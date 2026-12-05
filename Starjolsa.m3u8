@@ -1,0 +1,13 @@
+#EXTM3U
+#EXT-X-TARGETDURATION:8
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:25711
+#EXT-X-PROGRAM-DATE-TIME:2026-12-05T19:00:29.353Z
+#EXTINF:6.527,
+https://livetv.shamon-cable.net/proxy/proxy.php?id=dcc9aab05044c9ab5173e0d180dbdf839de5
+#EXTINF:7.194,
+https://livetv.shamon-cable.net/proxy/proxy.php?id=9e5af733c708634ee21ada96e313db2ea997
+#EXTINF:7.207,
+https://livetv.shamon-cable.net/proxy/proxy.php?id=df6932731f3ea45f349f0183266b086009d2
+#EXTINF:7.231,
+https://livetv.shamon-cable.net/proxy/proxy.php?id=f6f744c0f631a4868666262db050fd010d44
