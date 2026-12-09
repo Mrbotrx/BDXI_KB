@@ -1,8 +1,8 @@
 #EXTM3U
 # KB IPTV - BDXI
 # BEST FAST PLAYLIST
-# Total Channels: 812
-# Updated: 2026-12-08T18:54:15.171Z
+# Total Channels: 813
+# Updated: 2026-12-09T03:58:42.610Z
 # Facebook: https://www.facebook.com,kallyan.biswas.29
 
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla KB" tvg-logo="https://i.imgur.com/K1HmMRz.png" tvg-country="BD" group-title="Bangla" tvg-quality="720p",ATN Bangla KB
@@ -2502,6 +2502,9 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlis
 
 #EXTINF:-1 tvg-id="JTBSClassic.in" tvg-name="JTBS Classic KB" tvg-logo="https://jtbsclassic.dpdns.org/logo.png" tvg-country="IN" group-title="Culture",JTBS Classic KB
 https://jtbsclassic.dpdns.org/live.m3u8
+
+#EXTINF:-1 tvg-id="MediavisionTV.in" tvg-name="Mediavision TV KB" tvg-logo="https://iptv.mediavisionlive.in/image/Media-Vision-TV.png" tvg-country="IN" group-title="IPTV" tvg-quality="576i",Mediavision TV KB
+https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MovieBangla.bd" tvg-name="Movie Bangla KB" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" tvg-country="BD" group-title="Movies",Movie Bangla KB
 http://alvetv.com/moviebanglatv/8080/index.m3u8
