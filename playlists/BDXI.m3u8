@@ -1,8 +1,8 @@
 #EXTM3U
 # KB IPTV - BDXI
 # BEST FAST PLAYLIST
-# Total Channels: 813
-# Updated: 2026-12-12T23:47:26.142Z
+# Total Channels: 807
+# Updated: 2026-12-13T11:12:06.318Z
 # Facebook: https://www.facebook.com,kallyan.biswas.29
 
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla KB" tvg-logo="https://i.imgur.com/K1HmMRz.png" tvg-country="BD" group-title="Bangla" tvg-quality="720p",ATN Bangla KB
@@ -129,8 +129,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1
 #EXTINF:-1 tvg-id="AsianetSuvarnaNews.in" tvg-name="Asianet Suvarna News KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_SUVARNA_NEWS/images/LOGO_HD/image.png" tvg-country="IN" group-title="News" tvg-quality="1080p",Asianet Suvarna News KB
 https://asianetnews.vgcdn.net/vglive-sk-335835/playlist.m3u8
 
-#EXTINF:-1 tvg-id="B4UBhojpuri.in" tvg-name="B4U Bhojpuri Plus KB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN39000307N_20260623T013644SQUARE.png" tvg-country="IN" group-title="Movies" tvg-quality="1080p",B4U Bhojpuri Plus KB
-https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
+#EXTINF:-1 tvg-id="B4UBhojpuri.in" tvg-name="B4U Bhojpuri KB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN39000307N_20260623T013644SQUARE.png" tvg-country="IN" group-title="Movies" tvg-quality="1080p",B4U Bhojpuri KB
+https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 
 #EXTINF:-1 tvg-id="BalleBalle.in" tvg-name="Balle Balle HD KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" tvg-country="IN" group-title="Music" tvg-quality="1080p",Balle Balle HD KB
 https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
@@ -164,9 +164,6 @@ https://jmp2.uk/stvp-IN4000600Q
 
 #EXTINF:-1 tvg-id="BollywoodMasala.in" tvg-name="Bollywood Masala KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/bollywoodmasala.png" tvg-country="IN" group-title="Entertainment" tvg-quality="1080p",Bollywood Masala KB
 https://lamhas.net/bollywoodmasala/index.m3u8
-
-#EXTINF:-1 tvg-id="CalvaryTV.in" tvg-name="Calvary TV KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Calvary.png" tvg-country="IN" group-title="IPTV" tvg-quality="1080p",Calvary TV KB
-https://5dd3981940faa.streamlock.net/calvarytv/calvarytv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CCNET.in" tvg-name="CC NET KB" tvg-logo="https://play-lh.googleusercontent.com/q5iULjQ59LU1X_ExM6aKYQk64fouGbzBtdKTgNSgO8sHdGfTcgcbIaunns9pATnwu2ttBpAm-DftDzV6u-ClJg8" tvg-country="IN" group-title="Entertainment" tvg-quality="1080p",CC NET KB
 https://live.skystream.in/live/ccnet7082/index.m3u8
@@ -377,9 +374,6 @@ https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01
 #EXTINF:-1 tvg-id="IndiaTVSpeedNews.in" tvg-name="India TV Speed News KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS/images/LOGO_HD/image.png" tvg-country="IN" group-title="News" tvg-quality="1080p",India TV Speed News KB
 https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
 
-#EXTINF:-1 tvg-id="JalshaMovies.in" tvg-name="Jalsha Movies KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JALSHA_MOVIES/images/LOGO_HD/image.png" tvg-country="IN" group-title="Movies" tvg-quality="1080p",Jalsha Movies KB
-https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="JoyTV.in" tvg-name="Joy TV KB" tvg-logo="https://joytvchennai.org/wp-content/uploads/2026/04/cropped-512.png" tvg-country="IN" group-title="IPTV" tvg-quality="1080p",Joy TV KB
 https://ktismaservers.in:3412/live/joytvlive.m3u8
 
@@ -516,9 +510,6 @@ https://stream.ottlive.co.in/news21/index.m3u8
 
 #EXTINF:-1 tvg-id="NewsCapitalGujarat.in" tvg-name="News Capital Gujarat KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png" tvg-country="IN" group-title="News" tvg-quality="1080p",News Capital Gujarat KB
 https://newscapital.com/hls/main4/stream.m3u8
-
-#EXTINF:-1 tvg-id="NewsCapitalMarket.in" tvg-name="News Capital Market KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png" tvg-country="IN" group-title="Business" tvg-quality="1080p",News Capital Market KB
-https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987
 
 #EXTINF:-1 tvg-id="NewsMalayalam24x7.in" tvg-name="News Malayalam 24x7 KB" tvg-logo="https://i.postimg.cc/5tYt2Yg1/channels4_profile_(4).jpg" tvg-country="IN" group-title="News" tvg-quality="1080p",News Malayalam 24x7 KB
 https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
@@ -1502,9 +1493,6 @@ https://online.wayanadvision.in/hls/streaming1.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.in" tvg-name="Weatherspy KB" tvg-logo="https://i.imgur.com/KIEKOt1.png" tvg-country="IN" group-title="IPTV" tvg-quality="720p",Weatherspy KB
 https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="WOWKidz.in" tvg-name="WOW Kidz KB" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" tvg-country="IN" group-title="Animation" tvg-quality="720p",WOW Kidz KB
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
 #EXTINF:-1 tvg-id="YuppTVVeda.in" tvg-name="YuppTV Veda KB" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/cbjodg.png" tvg-country="IN" group-title="IPTV" tvg-quality="720p",YuppTV Veda KB
 https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
@@ -1652,10 +1640,10 @@ http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8
 https://cdn.pishow.tv/ott/live/227/master.m3u8
 
 #EXTINF:-1 tvg-id="B4UMovies.in" tvg-name="B4U Movies KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/b4u_movies.png" tvg-country="IN" group-title="Movies" tvg-quality="576p",B4U Movies KB
-http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass
+https://cdn.pishow.tv/ott/live/419/master.m3u8
 
 #EXTINF:-1 tvg-id="B4UMusic.in" tvg-name="B4U Music KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/B4U_Music.png" tvg-country="IN" group-title="Music" tvg-quality="576p",B4U Music KB
-http://66.102.126.10:8000/play/a01e/index.m3u8
+http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 
 #EXTINF:-1 tvg-id="BhaktiSagar.in" tvg-name="Bhakti Sagar KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png" tvg-country="IN" group-title="IPTV" tvg-quality="576p",Bhakti Sagar KB
 https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
@@ -1675,6 +1663,9 @@ https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8
 
 #EXTINF:-1 tvg-id="C10.in" tvg-name="C-10 KB" tvg-logo="https://papaji.freetvindia.com/media/channels/C-10.png" tvg-country="IN" group-title="News" tvg-quality="576p",C-10 KB
 https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
+
+#EXTINF:-1 tvg-id="CalvaryTV.in" tvg-name="Calvary TV KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Calvary.png" tvg-country="IN" group-title="IPTV" tvg-quality="576p",Calvary TV KB
+https://cdn.pishow.tv/ott/live/963/master.m3u8
 
 #EXTINF:-1 tvg-id="Chithiram.in" tvg-name="Chithiram KB" tvg-logo="https://i.imgur.com/xv9cWSh.png" tvg-country="IN" group-title="Kids" tvg-quality="576p",Chithiram KB
 https://cdn.pishow.tv/ott/live/1243/master.m3u8
@@ -1748,10 +1739,6 @@ https://fta.ektv.in/live/381/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/384/master.m3u8
 
-#EXTINF:-1 tvg-id="DDPunjabi.in" tvg-name="DD Punjabi KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_PUNJABI/images/LOGO_HD/image.png" tvg-country="IN" group-title="Culture" tvg-quality="576p",DD Punjabi KB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/177/master.m3u8
-
 #EXTINF:-1 tvg-id="DDSahyadri.in" tvg-name="DD Sahyadri KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SAHYADRI/images/LOGO_HD/image.png" tvg-country="IN" group-title="IPTV" tvg-quality="576p",DD Sahyadri KB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/187/master.m3u8
@@ -1786,7 +1773,8 @@ https://live.skystream.in/live/DrisyaPala2924/index.m3u8
 https://live.skystream.in/live/drishyakarunagapally/index.m3u8
 
 #EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV KB" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" tvg-country="IN" group-title="Lifestyle" tvg-quality="576p",FashionTV KB
-http://163.61.226.31:9981/stream/channelid/943090988?profile=pass
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/144/144_0.m3u8
 
 #EXTINF:-1 tvg-id="Fast1.in" tvg-name="Fast1 KB" tvg-logo="https://papaji.freetvindia.com/media/channels/fast1.png" tvg-country="IN" group-title="IPTV" tvg-quality="576p",Fast1 KB
 https://cdn.pishow.tv/ott/live/10008/master.m3u8
@@ -1924,9 +1912,6 @@ https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
 
 #EXTINF:-1 tvg-id="KalaignarSeithigal.in" tvg-name="Kalaignar Seithigal KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SEITHIGAL_24X7/images/LOGO_HD/image.png" tvg-country="IN" group-title="News" tvg-quality="576p",Kalaignar Seithigal KB
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
-
-#EXTINF:-1 tvg-id="KalikaTV.in" tvg-name="Kalika TV KB" tvg-logo="https://i.imgur.com/XWXFoJA.png" tvg-country="IN" group-title="Music" tvg-quality="576p",Kalika TV KB
-http://server.applelive.in/kalikatv/kalikatv.m3u8
 
 #EXTINF:-1 tvg-id="KanakNews.in" tvg-name="Kanak News KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KANAK_NEWS/images/LOGO_HD/image.png" tvg-country="IN" group-title="News" tvg-quality="576p",Kanak News KB
 https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
@@ -2391,9 +2376,6 @@ https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
 #EXTINF:-1 tvg-id="VyasChannel.in" tvg-name="Vyas NIC KB" tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg" tvg-country="IN" group-title="Education" tvg-quality="576p",Vyas NIC KB
 https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 
-#EXTINF:-1 tvg-id="WinTV.in" tvg-name="Win TV KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Win_TV.png" tvg-country="IN" group-title="IPTV" tvg-quality="576p",Win TV KB
-https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8
-
 #EXTINF:-1 tvg-id="ZeeAction.in" tvg-name="Zee Action KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ACTION_CINEMA/images/LOGO_HD/LOGO_HD_image.png" tvg-country="IN" group-title="Movies" tvg-quality="576p",Zee Action KB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/270/270_0.m3u8
@@ -2409,6 +2391,9 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/in
 
 #EXTINF:-1 tvg-id="DDNagaland.in" tvg-name="DD Nagaland KB" tvg-logo="https://i.imgur.com/HUL4aF6.png" tvg-country="IN" group-title="IPTV" tvg-quality="504p",DD Nagaland KB
 https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
+
+#EXTINF:-1 tvg-id="DDPunjabi.in" tvg-name="DD Punjabi KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_PUNJABI/images/LOGO_HD/image.png" tvg-country="IN" group-title="Culture" tvg-quality="504p",DD Punjabi KB
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8
 
 #EXTINF:-1 tvg-id="DDTripura.in" tvg-name="DD Tripura KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_TRIPURA/images/LOGO_HD/image.png" tvg-country="IN" group-title="IPTV" tvg-quality="504p",DD Tripura KB
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
@@ -2508,9 +2493,6 @@ https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MovieBangla.bd" tvg-name="Movie Bangla KB" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" tvg-country="BD" group-title="Movies",Movie Bangla KB
 http://alvetv.com/moviebanglatv/8080/index.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.in" tvg-name="Nickelodeon KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK/images/LOGO_HD/image.png" tvg-country="IN" group-title="Kids",Nickelodeon KB
-http://103.148.210.190:8000/play/a0zu
 
 #EXTINF:-1 tvg-id="OmShanti.in" tvg-name="Om Shanti KB" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Om_Shanti.png" tvg-country="IN" group-title="IPTV",Om Shanti KB
 https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8
